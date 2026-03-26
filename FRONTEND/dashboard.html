@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="dashboard.css">
+    <title>Sentiment analysis</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=SN+Pro:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+
+<body>
+
+    <header class="header1">
+        <h1 class="firsth1">Project13</h1>
+        <div class="result1">
+            <button class="results">Results</button>
+            <button class="firstb1">About this project</button>
+        </div>
+    </header>
+
+    <section class="Firstsection">
+        <div class="about">
+            <p class="heading">
+                Upload Email subject to check whether spam or not.
+            </p>
+        </div>
+        <div class="everythingcontainer">
+            <div class="btn">
+                <div class="sentiment">
+                    <div class="sentimentinput">
+                        <textarea type="text" class="sentinput"></textarea>
+                    </div>
+                </div>
+                <div class="answerwrapper">
+                    <div class="result">
+                        <p class="answer">
+                            <!-- The number present in image is 999. -->
+                        </p>
+                        <p class="answer1">
+                            <!-- Model confidence score is 999. -->
+                        </p>
+                    </div>
+                    <p class="uploadbtn">
+                        Upload Email
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="firstfooter">
+        <p class="footerp">THIS PROJECT IS MADE BY THE HOLY HANDS OF GOD UPRETI</p>
+    </footer>
+
+    <div class="Everything">
+        <div class="everythingwrapper">
+            <p class="projectname">Project 13 :- Spam Detection</p>
+            <p class="aboutproject">About this project</p>
+            <div class="everyprojectdetail">
+                <p class="projectdetail">This is my Thirteenth project in the domain of AI/ML/DL whose AI model is made by
+                    using the Pytorch and concepts of NLP(Natural Language Processing) and trained on a Spam-Ham dataset
+                    dataset of kaggle.</p>
+                <p class="projectdetail1">This Spam detector project detects whether there is an spam or not in your given
+                    Email subject.</p>
+
+                <p class="projectdetail1">This trained AI model detect the labels of subject and gives you a
+                    label that it could find in your given email subject and also give a Confidence score that
+                    represents that how much confident model really is to give you that output. </p>
+
+                <p class="labels">Labels :- </p>
+                <div class="list">
+                    <ul>
+                        <li>NoSpam</li>
+                        <li>Spam</li>
+                    </ul>
+                </div>
+            </div>
+
+            <p class="projectdetail2">So if you upload a subject of email then you
+                will get a predicted class from model in this scenario spam and notspam label and confidence score
+                that shows the surety of predicted class.</p>
+
+            <p class="whatiwanted">Conclusion</p>
+            <div class="whatiwanteddiv">
+                <p class="whatiwanted1">I trained this model on google colab notebook's free GPU T4(it comes with a
+                    specfic duration of usage) for 10 epochs and then the minimum loss was about 0.79 something and i
+                    got 69% accuracy on testing dataset of spam-ham dataset.</p>
+
+                <p class="labels">Test dataset metrics :- </p>
+                <div class="list">
+                    <ul>
+                        <li>1).Accuracy :- 0.6978 </li>
+                        <li>2).F1 :- 0.6639</li>
+                    </ul>
+                </div>
+                <p class="whatiwanted1">So final conclusion is that this model can predict the Spam or Notspam of subject .</p>
+                <p class="whatiwanted1">And even i will also consider this project as a learning project and i would not like to
+                    recommend this project's prediction as reliable predictions. </p>
+                <p class="whatiwanted1 thanks">Thanks</p>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="everythingcontainer1">
+        <div class="everything">
+            <p class="projectname1">Project 13 :- Spam Detection</p>
+            <div class="allimg">
+                    <img src="images/Screenshot 2026-03-26 100838.png" alt="" class="img">
+                    <img src="images/Screenshot 2026-03-26 100907.png" alt="" class="img">
+                    <img src="images/Screenshot 2026-03-26 100937.png" alt="" class="img">
+                    <img src="images/Screenshot 2026-03-26 101022.png" alt="" class="img">
+                    <img src="images/Screenshot 2026-03-26 101212.png" alt="" class="img">
+                    <img src="images/Screenshot 2026-03-26 101354.png" alt="" class="img">
+            </div>
+        </div>
+    </div>
+
+    <script src="dashboard.js"></script>
+
+</body>
+
+</html>
